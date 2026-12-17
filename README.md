@@ -111,4 +111,4 @@ GitHub: https://github.com/rahulguthi033-tech
 ---
 
 **Internship:** Elevate Labs – DevOps Internship  
-**Task:** Task 6 – Host a Static Website with GitHub Pages
+**Task:** Task 5 – Host a Static Website with GitHub Pages
